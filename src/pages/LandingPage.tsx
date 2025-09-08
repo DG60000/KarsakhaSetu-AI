@@ -16,7 +16,7 @@ const LandingPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center p-4 relative overflow-hidden">
       {/* Dark Green Semi-Circle at Top */}
-      <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[900px] h-[900px] bg-green-900 rounded-full"></div>
+      <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[950px] h-[950px] bg-green-900 rounded-full"></div>
       
       {/* Background Pattern - Note: This image URL might not be permanent */}
       <div className="absolute inset-0 opacity-10">
